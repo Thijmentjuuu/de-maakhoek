@@ -1,0 +1,14 @@
+DE-MAAKHOEK - STARTPAKKET
+
+1. Open index.html in een browser om de website lokaal te bekijken.
+2. Open index.html in een teksteditor en zoek naar:
+   const SHOP_EMAIL = 'VUL-HIER-JE-EMAILADRES-IN';
+3. Vervang de tekst tussen de aanhalingstekens door het e-mailadres waarop je aanvragen wilt ontvangen.
+4. Pas voorbeeldproducten, prijzen en contactinformatie aan voordat je publiceert.
+
+BELANGRIJK
+- De winkelmand en formulieren werken als voorkant.
+- Bij verzenden wordt een e-mailconcept geopend in het e-mailprogramma van de bezoeker.
+- De bezoeker moet die e-mail zelf nog versturen.
+- Er is nog geen automatische orderdatabase, uploadfunctie of online betaling ingebouwd.
+- Publiceer pas nadat je privacyverklaring, contactgegevens, verzendkosten en voorwaarden hebt toegevoegd.
